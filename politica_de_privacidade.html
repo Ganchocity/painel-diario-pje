@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — Painel Diário PJe</title>
+  <style>
+    body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; background: #f8fafc; color: #0f172a; margin: 0; padding: 32px 16px; line-height: 1.65; }
+    main { max-width: 780px; margin: 0 auto; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 32px 36px; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05); }
+    h1 { margin-top: 0; font-size: 1.6rem; color: #1e3a8a; }
+    h2 { margin-top: 26px; font-size: 1.12rem; color: #1e293b; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+    .meta { color: #475569; font-size: 0.92rem; margin-bottom: 20px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidade — Painel Diário PJe</h1>
+    <p class="meta"><strong>Última atualização:</strong> 02 de dezembro de 2026 · <strong>Extensão:</strong> Painel Diário PJe — Acompanhamento do acervo</p>
+    <h2>1. Finalidade da Extensão</h2>
+    <p>A extensão <strong>Painel Diário PJe</strong> tem a finalidade única de coletar estatísticas operacionais do acervo processual diretamente da sessão autenticada do usuário no portal PJe (Processo Judicial Eletrônico) e gerar um painel gerencial diário (download local ou publicação na biblioteca SharePoint Online / Microsoft 365 configurada pelo próprio usuário).</p>
+    <h2>2. Dados Acessados e Tratamento</h2>
+    <p>A extensão opera <strong>exclusivamente no navegador do usuário</strong>, utilizando a sessão já autenticada pelo próprio usuário no portal PJe (Processo Judicial Eletrônico) configurado e, opcionalmente, no SharePoint Online (<code>https://*.sharepoint.com/*</code>):</p>
+    <ul>
+      <li><strong>Dados lidos no PJe:</strong> número do processo, assunto principal, nome da tarefa atual, datas de entrada na tarefa e do último movimento, etiquetas gerenciais internas e identificação do perfil/lotação selecionado (para trava de segurança de perfil).</li>
+      <li><strong>Dados gravados no SharePoint Online:</strong> exclusivamente os arquivos do painel gerencial na pasta configurada pelo próprio usuário.</li>
+      <li><strong>Armazenamento local:</strong> configurações, trava de perfil, regras de prazo, feriados cadastrados e série histórica ficam salvos localmente em <code>chrome.storage.local</code>.</li>
+    </ul>
+    <h2>3. O que a Extensão NÃO Faz</h2>
+    <ul>
+      <li><strong>Não coleta nem armazena senhas, tokens ou credenciais de acesso</strong> do PJe ou do Microsoft 365.</li>
+      <li><strong>Não envia dados a servidores externos ou de terceiros</strong> — não existe backend próprio do desenvolvedor nem serviço externo fora da biblioteca SharePoint configurada pelo usuário.</li>
+      <li><strong>Não realiza rastreamento, telemetria, publicidade nem venda ou compartilhamento de dados.</strong></li>
+      <li><strong>Não executa código remoto:</strong> todos os scripts e modelos ficam empacotados localmente na extensão.</li>
+    </ul>
+    <h2>4. Controle e Remoção</h2>
+    <p>O usuário pode restringir a execução por perfil/lotação através da Trava de Perfil nas configurações e pode remover todos os dados locais a qualquer momento limpando os dados da extensão ou desinstalando-a no Google Chrome.</p>
+    <h2>5. Contato e Desenvolvedor</h2>
+    <ul>
+      <li><strong>Desenvolvedor:</strong> Francisco Cleyton Lira Ferreira</li>
+      <li><strong>Contato / Telefone:</strong> <a href="tel:+5588999985046">(88) 9.9998-5046</a></li>
+    </ul>
+    <p style="margin-top:22px;font-size:0.9rem;"><a href="./index.html">&larr; Voltar à página inicial da extensão</a></p>
+  </main>
+</body>
+</html>
